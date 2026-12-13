@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Cheat Engine
+Comment=A development environment focused on modding
+Exec=cheatengine-x86_64 %U
+Icon=cheatengine
+Terminal=false
+Categories=Development;Game;Qt;
+StartupWMClass=cheatengine-x86_64

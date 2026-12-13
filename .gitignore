@@ -1,0 +1,8 @@
+release/
+AppDir/
+dist/
+
+quick-sharun
+get-debloated-pkgs
+
+*.log

@@ -21,6 +21,7 @@ jobs:
             wget \
             zsync \
             xorg-server-xvfb \
+            unzip \
             qt6ct \
             kvantum \
             lxqt-qtplugin \
